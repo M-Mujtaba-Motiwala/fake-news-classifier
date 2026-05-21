@@ -1,0 +1,10 @@
+flask
+flask-cors
+scikit-learn
+pandas
+numpy
+nltk
+joblib
+requests
+beautifulsoup4
+gunicorn 

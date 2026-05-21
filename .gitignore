@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+
+# Large model files (optional — see Step 2 note)
+model/Fake.csv
+model/True.csv
